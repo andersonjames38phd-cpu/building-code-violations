@@ -6,7 +6,7 @@
 
 **Export buildings with new code violations in New York City and Chicago, with address, every violation, severity, inspection date and correction deadline.** New York rows add the company owner and managing agent from HPD registrations. Filter by keyword, severity, borough or ZIP. No API key.
 
-In the 14 days to 12 December, inspectors recorded open violations at 5,530 New York City building visits and 402 in Chicago. 3,979 of the New York visits found an immediately hazardous violation, and 90% list a company owner or managing agent.
+In the 14 days to 12 December, inspectors recorded open violations at 5,440 New York City building visits and 402 in Chicago. 3,979 of the New York visits found an immediately hazardous violation, and 91% list a company owner or managing agent.
 
 **Try it now →** [apify.com/Turboextract/building-code-violations](https://apify.com/Turboextract/building-code-violations)
 
@@ -120,6 +120,7 @@ for row in client.dataset(run["defaultDatasetId"]).iterate_items():
 | `boroughs` | – | NYC boroughs |
 | `zipCodes` | – | NYC ZIP codes |
 | `onlyWithOwnerCompany` | false | Skip buildings without a company owner or manager (NYC) |
+| `includePaperworkOrders` | false | Also return paperwork orders, like a missing registration (NYC) |
 | `maxResults` | 50 | Total cap per run |
 
 ---
@@ -149,7 +150,7 @@ for row in client.dataset(run["defaultDatasetId"]).iterate_items():
 ## Tips for best results
 
 - Keywords match the violation text, so `roof` returns only roof violations at each building.
-- One row is one building inspection. `violationCount` counts the violations that match your filters.
+- One row is one building inspection. Paperwork notices, like a missing registration, are left out by default. `violationCount` counts the violations that match your filters.
 - Class C means immediately hazardous, and owners get the shortest deadline to fix it.
 
 ---
