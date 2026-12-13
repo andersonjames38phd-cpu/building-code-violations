@@ -1,0 +1,95 @@
+[
+  {
+    "city": "New York",
+    "state": "NY",
+    "borough": "Manhattan",
+    "neighborhood": "Inwood",
+    "address": "170 Vermilyea Avenue",
+    "zip": "10034",
+    "inspectionDate": "2026-12-10",
+    "inspectionType": "Housing maintenance",
+    "violationCount": 2,
+    "highestSeverity": "Immediately hazardous",
+    "immediatelyHazardousCount": 1,
+    "violations": [
+      "§ 27-2005 ADM CODE & 309 M/D LAW ABATE THE NUISANCE CONSISTING OF PLEXI GLASS PANELS INSTALLED AT BUILDING ENTRANCE DOOR",
+      "§ 27-2005 ADM CODE REPLACE WITH NEW THE MISSING GLASS IN LIEU OF PLEXI AT BUILDING ENTRANCE DOOR"
+    ],
+    "violationCodes": [
+      "510",
+      "506"
+    ],
+    "status": "Open",
+    "correctBy": null,
+    "ownerCompany": "170 VERMILYEA LLC",
+    "ownerAddress": "514 WEST 184TH ST., #BSMT2, NY, NY 10033",
+    "managingCompany": "Executive Towers LLC",
+    "managingAddress": "514 West 184th St, BSMT2, New York, NY 10033",
+    "buildingId": "1064860",
+    "parcelId": "1022280007",
+    "inspectionId": "28934-2026-12-10",
+    "latitude": 40.867345,
+    "longitude": -73.919063
+  },
+  {
+    "city": "New York",
+    "state": "NY",
+    "borough": "Manhattan",
+    "neighborhood": "Manhattanville-West Harlem",
+    "address": "510 West 134 Street",
+    "zip": "10031",
+    "inspectionDate": "2026-12-10",
+    "inspectionType": "Housing maintenance",
+    "violationCount": 2,
+    "highestSeverity": "Immediately hazardous",
+    "immediatelyHazardousCount": 2,
+    "violations": [
+      "§ 27-2005, 27-2007, 27-2041.1 HMC, §238, § 309; § 107 (2) ( C) MDL AND 28 RCNY §25-171: REPLACE OR REPAIR THE SELF-CLOSING DOORS THAT IS MISSING OR DEFECTIVE HINGES AND LATCH AT SOUTH BULKHEAD DOOR LEADING TO ROOF EGRESS AT PUBLIC HALL STAIRS, 5th STORY",
+      "§ 27-2005, 27-2007, 27-2041.1 HMC, §238, § 309; § 107 (2) ( C) MDL AND 28 RCNY §25-171: REPLACE OR REPAIR THE SELF-CLOSING DOORS THAT IS MISSING OR DEFECTIVE HINGES AND LATCH AT NORTH BULKHEAD DOOR LEADING TO ROOF EGRESS AT PUBLIC HALL STAIRS, 5th STORY"
+    ],
+    "violationCodes": [
+      "530"
+    ],
+    "status": "Open",
+    "correctBy": null,
+    "ownerCompany": "510-512 YELLOW APPLE LLC",
+    "ownerAddress": "24 Church Street, Montclair, NJ 07042",
+    "managingCompany": "ESTATE REALTY GROUP INC",
+    "managingAddress": "800 3rd Ave, 1525, New York, NY 10022",
+    "buildingId": "1079733",
+    "parcelId": "1019870043",
+    "inspectionId": "40682-2026-12-10",
+    "latitude": 40.818604,
+    "longitude": -73.953625
+  },
+  {
+    "city": "Chicago",
+    "state": "IL",
+    "borough": null,
+    "neighborhood": null,
+    "address": "2300 W 64th St",
+    "zip": null,
+    "inspectionDate": "2026-12-11",
+    "inspectionType": "Periodic - Special Inspection Program",
+    "violationCount": 1,
+    "highestSeverity": null,
+    "immediatelyHazardousCount": null,
+    "violations": [
+      "OBSTRUCTIONS IN EXIT WAY: Failed to remove obstruction from exitway that hampers travel and evacuation. (13-160-070, 13-196-080)"
+    ],
+    "violationCodes": [
+      "CN015062"
+    ],
+    "status": "Open",
+    "correctBy": null,
+    "ownerCompany": null,
+    "ownerAddress": null,
+    "managingCompany": null,
+    "managingAddress": null,
+    "buildingId": "554972",
+    "parcelId": null,
+    "inspectionId": "13813310",
+    "latitude": 41.7775375438,
+    "longitude": -87.6810863383
+  }
+]
